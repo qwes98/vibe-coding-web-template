@@ -1,0 +1,5 @@
+# Local settings
+settings.local.json
+
+# Override global gitignore to track .claude/ in this repo
+!.claude/
