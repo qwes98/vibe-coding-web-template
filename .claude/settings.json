@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash scripts/hooks/check-dependency-guard.sh",
+            "description": "Block unapproved dependency additions to package.json"
+          }
+        ]
+      },
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash scripts/hooks/check-ts-only.sh",
+            "description": "Block creation of .js/.jsx source files"
+          }
+        ]
+      }
+    ]
+  }
+}
